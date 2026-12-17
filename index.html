@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karen Hinojosa</title>
+<meta name="description" content="Karen Hinojosa is a Government student at The University of Texas at Austin bringing research, policy and people skills to tech.">
+<meta property="og:title" content="Karen Hinojosa">
+<meta property="og:description" content="A UT Austin Government student bringing research, policy and people skills to tech.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23BF5700'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/familjen-grotesk@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/familjen-grotesk@5/wght-italic.css">
+
+<!-- ============================================================
+     HOW TO EDIT THIS PAGE
+     On GitHub, open index.html, click the pencil, change the words
+     between the tags, then click "Commit changes".
+     Skip down to "PAGE CONTENT STARTS HERE". Each section is labeled.
+     Everything between <style> and </style> is design only.
+     ============================================================ -->
+<style>
+:root{
+  /* UT Austin colors */
+  --orange:#BF5700; --charcoal:#333F48; --limestone:#ECEBE6; --line:#D6D2C4; --white:#fff;
+  --muted:#59646D;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--charcoal);font:400 1.125rem/1.6 "Familjen Grotesk Variable","Familjen Grotesk",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0}
+h1,h2,h3{line-height:1.12;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2rem,4vw,2.75rem)}
+h3{font-size:1.375rem;line-height:1.25}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+[lang=es]{font-style:italic}
+section{scroll-margin-top:24px}
+
+/* top of page */
+.hero{background:var(--orange);color:var(--white)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-block:24px}
+.bar b{font-weight:600}
+.bar nav{display:flex;gap:28px}
+.bar a{text-decoration:none}
+.bar a:hover{text-decoration:underline}
+.open{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(40px,7vw,88px) clamp(56px,9vw,112px)}
+h1{font-size:clamp(2.5rem,5.2vw,4rem);line-height:1.04;letter-spacing:-.025em}
+.open p.lede{margin-top:24px;font-size:1.25rem;line-height:1.5;color:#fff;max-width:32em}
+
+/* survey question, used in the hero and the case study */
+.q{border:0;min-width:0;background:var(--white);color:var(--charcoal);border-radius:10px;padding:clamp(20px,3vw,32px)}
+.q .ask{font-size:1.375rem;line-height:1.25;font-weight:600;display:block}
+.q .ask + [lang=es]{display:block;color:var(--muted);margin-top:4px}
+.opts{margin-top:20px;display:grid;gap:4px}
+.opt{display:grid;grid-template-columns:24px 1fr;gap:0 12px;align-items:start;padding:9px 12px;margin:0 -12px;border-radius:6px}
+label.opt{cursor:pointer}
+label.opt:hover{background:var(--limestone)}
+.opt input{appearance:none;width:22px;height:22px;margin:3px 0 0;border:2px solid var(--muted);border-radius:50%;background:var(--white);cursor:pointer}
+.opt input:checked{border-color:var(--orange);background:radial-gradient(circle,var(--orange) 0 6px,var(--white) 6.8px)}
+.opt:has(input:checked){background:var(--limestone)}
+.opt [lang=es]{display:block;font-size:1rem;line-height:1.4;color:var(--muted)}
+.ans{display:grid;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.ans p{grid-area:1/1;visibility:hidden}
+.ans a{font-weight:600}
+.q:has(#q1:checked) .a1,.q:has(#q2:checked) .a2,.q:has(#q3:checked) .a3,.q:has(#q4:checked) .a4{visibility:visible}
+
+/* case studies */
+.work{padding-block:clamp(64px,9vw,112px)}
+.work .title{max-width:17em}
+.standfirst,.lede,.timeline p,.story p{text-wrap:pretty}
+.standfirst{margin-top:20px;font-size:1.25rem;line-height:1.5;max-width:38em}
+.cols{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(32px,6vw,80px);margin-top:48px}
+.facts{display:grid;gap:18px;align-content:start;font-size:1rem;line-height:1.45}
+.facts dt{color:var(--muted)}
+.facts dd{font-weight:500}
+.story{display:grid;gap:44px}
+.story p,.story ul{max-width:37em;margin-top:12px}
+.story ul{padding-left:1.15em}
+.story li{margin-top:8px}
+.story li::marker{color:var(--muted)}
+.sample{background:var(--limestone);border-radius:10px;padding:clamp(20px,3vw,32px);max-width:660px;margin-top:24px}
+.sample .q{background:none;padding:0}
+.sample .opts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 16px}
+.sample .opt{padding:0;margin:0;gap:0 10px}
+.sample .dot{width:20px;height:20px;margin-top:4px;border:2px solid var(--muted);border-radius:50%;background:var(--white)}
+figcaption{font-size:1rem;line-height:1.45;color:var(--muted);margin-top:16px;max-width:38em}
+.chart{max-width:660px;margin-top:24px}
+.chart table{width:100%;border-collapse:collapse}
+.chart caption{text-align:left;font-weight:600;padding-bottom:12px}
+.chart th{font-weight:400;text-align:left;width:12.5em;padding:7px 16px 7px 0;line-height:1.3}
+.chart td{padding:7px 0}
+.chart .b{display:flex;align-items:center;gap:10px}
+.chart .b i{height:20px;width:calc(var(--v)*1.6%);background:var(--orange);border-radius:0 4px 4px 0}
+.chart .b span{font-weight:600;font-variant-numeric:tabular-nums}
+
+.second{background:var(--limestone)}
+.second .work{padding-block:clamp(56px,7vw,88px)}
+.second .cols{margin-top:36px}
+.second p{max-width:37em}
+
+.contact{background:var(--orange);color:var(--white);padding-block:28px}
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 40px}
+.contact .links{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:600}
+.contact .links a{overflow-wrap:anywhere}
+
+/* photo in the timeline */
+.shot{max-width:560px;margin-top:20px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px}
+.shot figcaption{margin-top:10px}
+.story .shot{max-width:460px;margin-top:24px}
+
+@media (max-width:820px){
+  .open,.cols{grid-template-columns:minmax(0,1fr)}
+  .cols{margin-top:32px}
+  .facts{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  body{font-size:1.0625rem}
+  .bar nav{gap:8px 16px;flex-wrap:wrap}
+  .chart th{width:7.5em;font-size:1rem}
+  .chart .b i{width:calc(var(--v)*1.25%)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero,.contact{background:none;color:var(--charcoal)}.open p.lede,.contact p{color:var(--charcoal)}}
+/* friendship study */
+.second .sample,.second .chart.full .b u,.second .chips li{background:var(--white)}
+.try legend{float:left;width:100%;padding:0}
+.sample .q.try,.sample.try{padding:clamp(20px,3vw,32px)}
+.sample.try .ask{font-size:1.25rem;line-height:1.35}
+.sample.try .opts{grid-template-columns:1fr;gap:4px}
+.sample.try .opt{padding:10px 12px;margin:0 -12px}
+
+.got{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr) 8.5em;gap:12px;align-items:center;margin-top:6px;visibility:hidden}
+.got i{height:12px;width:0;background:var(--orange);border-radius:0 4px 4px 0;transition:width .5s ease-out}
+.got b{font-weight:600;font-size:1rem}
+.try:has(input:checked) .got{visibility:visible}
+.try:has(input:checked) .got i{width:calc(var(--v)*1%)}
+.story .hint{display:grid;margin-top:12px;color:var(--muted);font-size:1rem}
+.story .hint p{grid-area:1/1;margin:0}
+.hint .after{visibility:hidden}
+.try:has(input:checked) .after{visibility:visible}
+.try:has(input:checked) .before{visibility:hidden}
+.chart.full .b u{flex:1;background:var(--limestone);border-radius:0 4px 4px 0}
+.chart.full .b i{display:block;width:calc(var(--v)*1%)}
+.chart.full .b span{width:2.6em}
+blockquote{margin:24px 0;font-size:1.5rem;line-height:1.3;font-weight:500;max-width:24em}
+blockquote footer{font-size:1rem;font-weight:400;color:var(--muted);margin-top:8px}
+/* experience timeline */
+.timeline{list-style:none;margin:48px 0 0;padding:0;max-width:760px}
+.timeline>li{position:relative;padding:0 0 48px 34px}
+.timeline>li::before{content:"";position:absolute;left:6px;top:14px;bottom:-14px;width:3px;background:var(--line)}
+.timeline>li:last-child{padding-bottom:0}
+.timeline>li:last-child::before{bottom:0}
+.timeline>li::after{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px var(--white)}
+.timeline .when{color:var(--orange);font-weight:700;font-size:1rem}
+.timeline h3{margin-top:2px}
+.timeline .org{color:var(--muted);margin-top:2px}
+.timeline .org + p{margin-top:12px}
+.timeline ul{padding-left:1.15em;margin-top:10px}
+.timeline ul li{margin-top:6px}
+.timeline ul li::marker,.story li::marker{color:var(--orange)}
+.timeline a{color:var(--orange);font-weight:600}
+
+
+/* skills */
+.skill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(32px,6vw,80px);margin-top:36px}
+.skill-cols h3{font-size:1.1875rem;margin-bottom:14px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--limestone);border-radius:20px;padding:5px 14px;font-size:1rem;line-height:1.4;font-weight:600}
+
+.story ul.chips{padding:0;margin-top:20px;max-width:660px}
+.story ul.chips li{margin:0}
+
+.pics{max-width:660px;margin-top:28px}
+.pics div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pics img{display:block;width:100%;height:auto;border-radius:10px}
+
+/* what I bring */
+.bring{padding-block:clamp(56px,7vw,88px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(28px,4vw,56px);margin-top:32px}
+.bring .sub{margin-top:56px;font-size:1.5rem}
+.three h4{margin:0;font-size:1.1875rem;line-height:1.25;font-weight:600}
+.bring .three{margin-top:24px}
+.three p{margin-top:8px;text-wrap:pretty}
+
+/* education */
+.school{background:var(--charcoal);color:var(--white);padding-block:clamp(48px,6vw,72px)}
+.school p{max-width:36em;margin-top:12px}
+.school .deg{font-size:1.375rem;font-weight:600;margin-top:16px}
+.school .before-ut{margin-top:28px;color:var(--limestone)}
+
+/* photo and first question */
+.open{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);padding-block:clamp(24px,4vw,48px) clamp(36px,5vw,56px)}
+.me{display:block;width:100%;height:auto;max-width:430px;justify-self:end;border-radius:10px}
+.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);grid-template-areas:"lead opts" "ans opts";grid-template-rows:auto 1fr;gap:0 clamp(28px,5vw,64px)}
+.first .lead{grid-area:lead}
+.first .opts{grid-area:opts;margin-top:0;grid-template-columns:1fr 1fr;gap:4px 24px;align-content:center}
+.first .ans{grid-area:ans;align-content:start}
+.hero>.wrap{padding-bottom:clamp(56px,8vw,96px)}
+@media (max-width:820px){
+  .open{grid-template-columns:minmax(0,1fr)}
+  .me{justify-self:start;max-width:340px}
+  .first{grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "opts" "ans"}
+  .first .opts{margin-top:20px}
+}
+@media (max-width:560px){.first .opts{grid-template-columns:minmax(0,1fr)}}
+
+/* quick facts at the top */
+.quick{display:flex;flex-wrap:wrap;gap:16px 36px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.45)}
+.quick dt{font-size:1rem}
+.quick dd{font-weight:700}
+
+.hero :focus-visible,.contact :focus-visible,.school :focus-visible{outline-color:var(--white)}
+.hero .q :focus-visible{outline-color:var(--charcoal)}
+@media (max-width:820px){.three,.skill-cols{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.got i{transition:none}}
+</style>
+</head>
+
+<!-- ================= PAGE CONTENT STARTS HERE ================= -->
+<body>
+
+<!-- ===== TOP OF PAGE ===== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <b>Karen Hinojosa</b>
+      <nav aria-label="Main">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="open">
+      <div>
+        <h1>People tell you more when they feel heard.</h1>
+        <p class="lede">I’m Karen. I’m interested in the people behind new technology, and in how public policy responds to it. I’ve led two research projects, helped constituents through a Texas senator’s office, and started a campus organization that’s still running.</p>
+        <dl class="quick">
+          <div><dt>School</dt><dd>The University of Texas at Austin</dd></div>
+          <div><dt>Degree</dt><dd>B.A. in Government, expected May 2028</dd></div>
+        </dl>
+      </div>
+
+      <!-- Photo: upload photo.jpg next to this file -->
+      <img class="me" src="photo.jpg" width="960" height="1200" alt="Karen Hinojosa smiling, in a dark blazer and white blouse">
+    </div>
+
+    <!-- The clickable question. Change the answers in the <p class="a1"> lines. -->
+    <div class="q first" role="radiogroup" aria-labelledby="first-q">
+      <div class="lead" id="first-q">
+        <span class="ask">What would you like to ask me first?</span>
+        <span lang="es">¿Qué te gustaría preguntarme primero?</span>
+      </div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="first" id="q1" checked><span>What have you worked on?<span lang="es">¿En qué has trabajado?</span></span></label>
+        <label class="opt"><input type="radio" name="first" id="q2"><span>Do you work in Spanish?<span lang="es">¿Trabajas en español?</span></span></label>
+        <label class="opt"><input type="radio" name="first" id="q3"><span>What have you done outside class?<span lang="es">¿Qué has hecho fuera de clase?</span></span></label>
+        <label class="opt"><input type="radio" name="first" id="q4"><span>How do I reach you?<span lang="es">¿Cómo te contacto?</span></span></label>
+      </div>
+      <div class="ans">
+        <p class="a1">Two studies, on fairness in friendships and on grief in Laredo, and a week of student mental health events. <a href="#work">See my projects</a></p>
+        <p class="a2">Yes. The Laredo survey put its questions in English and Spanish together, like this one. <a href="#bilingual">See a question from it</a></p>
+        <p class="a3">I’ve helped constituents in a Texas Senate office, founded a campus organization, and now work in an immigration law office. <a href="#experience">See my experience</a></p>
+        <p class="a4"><a href="mailto:karennmunozz1906@gmail.com">Email me</a> or find me on <a href="https://www.linkedin.com/in/karen-edith-hinojosa-5123b5368/">LinkedIn</a>.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== WHAT I BRING ===== -->
+<section id="bring">
+  <div class="wrap bring">
+    <h2>Why tech</h2>
+    <p class="standfirst">Technology changes quickly, and public policy has to respond. I’m interested in the people on both sides of that. I learned Python in AP Computer Science, and next I want to work on a website project for my university.</p>
+    <h3 class="sub">What I’d bring to a team</h3>
+    <div class="three">
+      <div>
+        <h4>Understanding people</h4>
+        <p>I’ve led two survey projects, one of them bilingual. I look at the numbers, then at people’s own words to understand them.</p>
+      </div>
+      <div>
+        <h4>Policy and privacy</h4>
+        <p>I’ve researched legislation, filed public records requests and handled confidential files. I know rules land on real people.</p>
+      </div>
+      <div>
+        <h4>Operations and support</h4>
+        <p>I’ve managed about $10,000 for a team, led a week of events for about 150 people, and built an organization that lasted.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CASE STUDY 1: FRIENDSHIP STUDY ===== -->
+<section class="second" id="work">
+<div class="wrap work">
+  <h2 class="title">Do close friends keep score?</h2>
+  <p class="standfirst">Most of us have wondered whether we give more than we get. Four of us studied what UT Austin students think is fair in a close friendship: giving equally, or giving more to whoever needs it. We paired a survey with interviews, so we could hear the reasons behind the answers. As project manager, I worked on nearly every part of it.</p>
+
+  <div class="cols">
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Project manager</dd></div>
+      <div><dt>Team</dt><dd>Four UT Austin students</dd></div>
+      <div><dt>When</dt><dd>Fall 2026</dd></div>
+      <div><dt>Participants</dt><dd>53 survey responses and 8 interviews</dd></div>
+      <div><dt>Methods</dt><dd>Qualtrics survey, interviews, theme coding, t-tests and correlation in Excel</dd></div>
+    </dl>
+
+    <div class="story">
+      <div>
+        <h3>Asking about real situations</h3>
+        <p>People can agree with a general statement about friendship and still choose differently when money or time is involved. The survey asked both ways: rating statements, then four everyday scenarios. Here is one of them.</p>
+
+        <!-- The scenario visitors can answer. Wording is from the survey. -->
+        <fieldset class="q sample try">
+          <legend class="ask">Your close friend recently lost their job and is struggling financially. You usually go out to eat together. What would you consider the fairest approach?</legend>
+          <div style="clear:both"></div>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="eat" id="e1"><span>Choose less expensive activities so both friends can contribute equally.</span><span class="got"><i style="--v:45.3"></i><b>45% of students</b></span></label>
+            <label class="opt"><input type="radio" name="eat" id="e2"><span>Offer to cover more of the cost while your friend is struggling, without expecting immediate repayment.</span><span class="got"><i style="--v:54.7"></i><b>55% of students</b></span></label>
+          </div>
+          <div class="hint"><p class="before">Pick one to see how 53 students answered.</p><p class="after">This scenario split students more than any other.</p></div>
+        </fieldset>
+      </div>
+
+      <div>
+        <h3>What we found</h3>
+        <p>On the rating questions, the two approaches came out even: 4.23 out of 5 for giving equally and 4.26 for giving by need, with no significant difference (p = .617). The scenarios told us more. Nearly everyone chose need when a friend was hurting or studying. Rides and money were much closer.</p>
+        <figure class="chart full">
+          <table>
+            <caption>Students who chose giving by need</caption>
+            <tr><th scope="row">Emotional support</th><td><div class="b"><u><i style="--v:96.2"></i></u><span>96%</span></div></td></tr>
+            <tr><th scope="row">Help with studying</th><td><div class="b"><u><i style="--v:90.6"></i></u><span>91%</span></div></td></tr>
+            <tr><th scope="row">Rides</th><td><div class="b"><u><i style="--v:58.5"></i></u><span>58%</span></div></td></tr>
+            <tr><th scope="row">Money trouble</th><td><div class="b"><u><i style="--v:54.7"></i></u><span>55%</span></div></td></tr>
+          </table>
+          <figcaption>53 students. Everyone else chose the equal option.</figcaption>
+        </figure>
+      </div>
+
+      <div>
+        <h3>What the interviews added</h3>
+        <p>All eight people we interviewed preferred stepping up for a friend over keeping things strictly even. They didn’t expect quick payback for emotional support, but repeated practical or financial favors did create expectations. They also separated a rough patch from a friendship that is always one-sided.</p>
+        <blockquote>“I hate to think of friendships as transactions.”<footer>Interview participant</footer></blockquote>
+        <p>Our conclusion was that satisfaction depends more on friends sharing the same expectations than on which approach they follow.</p>
+      </div>
+
+      <div>
+        <h3>What this study can’t tell you</h3>
+        <p>The sample was small, self-reported and 74% women, so we treated gender differences as descriptive only. We didn’t study friendships that had ended. A next study could interview both friends in a pair and compare how each sees the balance.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== CASE STUDY 2: DAY OF THE DEAD STORIES PROJECT ===== -->
+<section id="laredo">
+<div class="wrap work">
+  <h2 class="title">How do you ask a stranger about someone they’ve lost?</h2>
+  <p class="standfirst">For the Day of the Dead Stories Project, our honor society chapter asked people in Laredo, Texas how they remember loved ones, and whether telling those stories helps with grief.</p>
+
+  <div class="cols">
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Project lead</dd></div>
+      <div><dt>Team</dt><dd>Phi Theta Kappa, Theta Theta chapter, Laredo College</dd></div>
+      <div><dt>When</dt><dd>September to November 2024</dd></div>
+      <div><dt>Participants</dt><dd>92 across two public events</dd></div>
+      <div><dt>Methods</dt><dd>Bilingual survey, written stories, tone coding</dd></div>
+    </dl>
+
+    <div class="story">
+      <div>
+        <h3>Making a hard question easier to answer</h3>
+        <p>Grief is private, and we were asking about it at public events. We made five choices to make that easier:</p>
+        <ul>
+          <li><strong>Start with something familiar.</strong> Our booth offered lotería and face painting to build some trust with people we had never met.</li>
+          <li><strong>Give people something to do with the memory.</strong> I created an interactive ofrenda, an altar where people could leave photos, messages and mementos.</li>
+          <li><strong>Use both languages.</strong> Laredo sits on the border with Mexico, so people could read and answer in English or Spanish.</li>
+          <li><strong>Offer paper and phone.</strong> People could scan a QR code or fill out a printed form.</li>
+          <li><strong>Go to more than one place.</strong> We went to a stadium festival, a city event in a park, and a senior center.</li>
+        </ul>
+        <!-- Photo: upload booth.jpg next to this file -->
+        <figure class="shot">
+          <img src="booth.jpg" width="698" height="354" loading="lazy" alt="Visitors playing lotería at a booth table covered with game cards and small prizes">
+          <figcaption>Our booth at the city’s Day of the Dead event, with lotería cards and prizes.</figcaption>
+        </figure>
+        <figure class="sample" id="bilingual">
+          <div class="q">
+            <span class="ask">Do you prepare an ofrenda at your home?</span>
+            <span lang="es">¿Preparas una ofrenda en tu casa?</span>
+            <div class="opts">
+              <div class="opt"><span class="dot"></span><span>Always<span lang="es">Siempre</span></span></div>
+              <div class="opt"><span class="dot"></span><span>Frequently<span lang="es">Frecuentemente</span></span></div>
+              <div class="opt"><span class="dot"></span><span>Occasionally<span lang="es">Ocasionalmente</span></span></div>
+              <div class="opt"><span class="dot"></span><span>Rarely<span lang="es">Casi nunca</span></span></div>
+              <div class="opt"><span class="dot"></span><span>Never<span lang="es">Nunca</span></span></div>
+            </div>
+          </div>
+          <figcaption>One of the survey’s questions, redrawn here.</figcaption>
+        </figure>
+      </div>
+
+      <div>
+        <h3>What people told us</h3>
+        <p>Remembrance was the main draw. Nine in ten said they take part at least partly to remember loved ones. Few said it was only for the festivities.</p>
+        <figure class="chart">
+          <table>
+            <caption>Why people take part in Day of the Dead</caption>
+            <tr><th scope="row">To remember loved ones</th><td><div class="b"><i style="--v:46.2"></i><span>46%</span></div></td></tr>
+            <tr><th scope="row">Both reasons</th><td><div class="b"><i style="--v:44.2"></i><span>44%</span></div></td></tr>
+            <tr><th scope="row">For the fiestas and events</th><td><div class="b"><i style="--v:9.6"></i><span>10%</span></div></td></tr>
+          </table>
+          <figcaption>Share of people who answered this question.</figcaption>
+        </figure>
+        <p style="margin-top:28px">The written stories carried what the numbers couldn’t. People told us what someone was like, repeated advice they still live by, and remembered the meals they shared. They wrote about family, teachers and, in about 5% of cases, a pet. We marked passages as fond or melancholic, and many stories held both.</p>
+      </div>
+
+      <div>
+        <h3>What this study can’t tell you</h3>
+        <p>We surveyed people who had chosen to attend these events, and most were between 18 and 33. The results describe them, not all of Laredo. The stories show people reflecting on loss, but a one-time survey can’t prove that telling them helped anyone heal.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== PROJECT 3: DE-STRESS FEST ===== -->
+<section class="second" id="destress">
+<div class="wrap work">
+  <h2 class="title">How do you get stressed students to take a break?</h2>
+  <p class="standfirst">De-Stress Fest was a week of events for Mental Health Awareness Week at Laredo College, timed for when students were facing finals and graduation. About 150 people came.</p>
+  <div class="cols">
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Project lead</dd></div>
+      <div><dt>Partners</dt><dd>Phi Theta Kappa, Student Government, Student Life and other campus groups</dd></div>
+      <div><dt>When</dt><dd>March to May 2025</dd></div>
+      <div><dt>Turnout</dt><dd>About 150 people</dd></div>
+      <div><dt>Scale</dt><dd>7+ events across two campuses</dd></div>
+    </dl>
+    <div class="story">
+      <div>
+        <h3>Making help feel easy to accept</h3>
+        <p>A talk about stress can feel like one more thing to sit through. We mixed coping workshops with things students already enjoy, so there was more than one way in.</p>
+        <ul class="chips events" aria-label="Events"><li>Movie and karaoke night</li><li>Lotería</li><li>Healthy coping workshops</li><li>Painting</li><li>Cycling class</li><li>Water Day</li><li>4x4 volleyball tournament</li></ul>
+        <!-- Photos: upload tote-bags.jpg and grow-kits.jpg next to this file -->
+        <figure class="pics">
+          <div>
+            <img src="tote-bags.jpg" width="900" height="900" loading="lazy" alt="Blank canvas tote bags with colorful straps and zip pouches laid out on a green table">
+            <img src="grow-kits.jpg" width="900" height="900" loading="lazy" alt="Daisy, sunflower and cactus grow kits in small clay pots, lined up on a green table">
+          </div>
+          <figcaption>Tote bags and pouches ready for painting, and plant grow kits for students.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <h3>Running the week</h3>
+        <ul>
+          <li>Led planning and coordination across several campus groups that had to work as one team.</li>
+          <li>Designed flyers and promoted the events on social media and around campus.</li>
+          <li>Helped organize every event and took part in person.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience">
+<div class="wrap work">
+  <h2>Experience</h2>
+  <ol class="timeline">
+    <li>
+      <p class="when">Nov 2026 to present</p>
+      <h3>Immigration legal intern</h3>
+      <p class="org">O’Connor &amp; Associates, PLLC, Austin, TX</p>
+      <p>Behind every case file is a person waiting on an answer. I help make sure theirs is complete and correct.</p>
+      <ul>
+        <li>Assist attorneys and legal assistants with case documents, forms and federal filings.</li>
+        <li>Prepare and file Freedom of Information Act requests with federal agencies.</li>
+        <li>Protect confidential client information at every step, the same care people’s data deserves anywhere.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Jun to Aug 2025</p>
+      <h3>Legislative intern</h3>
+      <p class="org">Office of Texas Senator Judith Zaffirini, Dean of the Senate, Laredo, TX</p>
+      <p>What stuck with me was being the bridge between constituents and the help they needed.</p>
+      <ul>
+        <li>Talked with constituents to understand their concerns and connected them with government resources, including public assistance programs.</li>
+        <li>Researched legislation for the office.</li>
+        <li>Supported community engagement and office events.</li>
+        <li>Earned a Certificate of Excellence from the Senator.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Jan to May 2025</p>
+      <h3>Chapter president</h3>
+      <p class="org">Phi Theta Kappa honor society, Laredo College</p>
+      <p>Leading the chapter meant making sure everyone had a real part in the work.</p>
+      <ul>
+        <li>Ran executive meetings, assigned responsibilities and set goals for member participation and outreach.</li>
+        <li>Led <a href="#destress">De-Stress Fest</a>, a week of mental health events that drew about 150 people.</li>
+        <li>Represented the chapter at campus, regional and national events.</li>
+      </ul>
+      <!-- Photo: upload meeting.jpg next to this file -->
+      <figure class="shot">
+        <img src="meeting.jpg" width="882" height="588" loading="lazy" alt="Karen standing beside a projected agenda, speaking to the group in a conference room">
+        <figcaption>Presenting a chapter meeting recap, March 2025.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <p class="when">Jan to May 2025</p>
+      <h3>Campus organizer</h3>
+      <p class="org">MOVE Texas, Laredo, TX</p>
+      <p>Laredo College didn’t have a chapter, so I started one. Today it’s an established campus organization.</p>
+      <ul>
+        <li>Registered about 200 students to vote and hosted civic education events.</li>
+        <li>Recruited members, and worked with student groups and administrators so the chapter would last.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Sep to Dec 2024</p>
+      <h3>Vice president of fellowship and service</h3>
+      <p class="org">Phi Theta Kappa honor society, Laredo College</p>
+      <p>We spent the fall showing up for people, through grief and through flu season.</p>
+      <ul>
+        <li>Led the <a href="#laredo">Day of the Dead Stories Project</a>, our community study on grief and storytelling.</li>
+        <li>Helped present a plan for free flu shots to the college’s Vice President of Student Success and Enrollment. He backed it, and the college helped pay for it.</li>
+        <li>Worked with CVS Pharmacy to provide about 50 shots across both campuses, and tracked attendance to plan future drives.</li>
+        <li>Led communication that kept members and officers informed and involved.</li>
+      </ul>
+      <!-- Photo: upload flu-meeting.jpg next to this file -->
+      <figure class="shot">
+        <img src="flu-meeting.jpg" width="1070" height="500" loading="lazy" alt="Students and college staff around a conference table during a planning meeting">
+        <figcaption>Presenting the flu shot plan to college leadership, October 2024.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <p class="when">Sep 2024 to May 2025</p>
+      <h3>Student senator</h3>
+      <p class="org">Student Government Association, Laredo College</p>
+      <ul>
+        <li>Reviewed proposed changes to the student constitution on the Constitutional Task Force.</li>
+        <li>Spoke up for student concerns and helped plan campus events on the Programming Committee.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Sep 2024 to Feb 2025</p>
+      <h3>Treasurer</h3>
+      <p class="org">Palomino Empire Dance Team, Laredo, TX</p>
+      <p>The team trusted me with its money, so every dollar had to be accounted for.</p>
+      <ul>
+        <li>Managed about $10,000 for travel, uniforms and events, keeping the account balance between a set minimum and maximum.</li>
+        <li>Processed payments, reimbursements and other transactions.</li>
+        <li>Oversaw fundraising and coordinated events and sponsorships to support the team.</li>
+        <li>Planned finances with fellow officers for travel, competitions, performances and community outreach.</li>
+      </ul>
+    </li>
+    <li>
+      <p class="when">Jun 2022 to Aug 2026</p>
+      <h3>Front desk clerk and trainer</h3>
+      <p class="org">Best Western San Isidro Inn, Laredo, TX</p>
+      <ul>
+        <li>Represented the hotel with companies, Border Patrol and teachers.</li>
+        <li>Trained three new employees.</li>
+      </ul>
+    </li>
+  </ol>
+</div>
+</section>
+
+<!-- ===== SKILLS =====
+     To add a skill, copy one <li>...</li> and change the words. -->
+<section class="second" id="skills">
+  <div class="wrap work">
+    <h2>Skills</h2>
+    <div class="skill-cols">
+      <div>
+        <h3>Research and analysis</h3>
+        <ul class="chips">
+          <li>Survey research</li>
+          <li>Interviews</li>
+          <li>Field research</li>
+          <li>Bilingual research</li>
+          <li>Literature review</li>
+          <li>Theme coding</li>
+          <li>Descriptive statistics</li>
+          <li>T-tests</li>
+          <li>Pearson correlation</li>
+          <li>Root-cause analysis</li>
+          <li>Legislative research</li>
+          <li>Public policy</li>
+          <li>Presenting findings</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Communication and operations</h3>
+        <ul class="chips">
+          <li>Professional documentation</li>
+          <li>FOIA requests</li>
+          <li>Confidential records</li>
+          <li>Needs assessment</li>
+          <li>Constituent services</li>
+          <li>Stakeholder communication</li>
+          <li>Staff training</li>
+          <li>Project management</li>
+          <li>Community outreach</li>
+          <li>Event planning</li>
+          <li>Flyer design</li>
+          <li>Social media promotion</li>
+          <li>Financial recordkeeping</li>
+          <li>Budget management</li>
+          <li>Cross-team coordination</li>
+          <li>Fundraising</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tools and languages</h3>
+        <ul class="chips">
+          <li>Qualtrics</li>
+          <li>Excel</li>
+          <li>Google Forms</li>
+          <li>Google Workspace</li>
+          <li>Microsoft Office</li>
+          <li>Python</li>
+          <li>English</li>
+          <li lang="es">Español</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Leadership and awards</h3>
+        <ul class="chips">
+          <li>Chapter president, Phi Theta Kappa</li>
+          <li>Certificate of Excellence, Senator Zaffirini</li>
+          <li>Distinguished Chapter Officer Team, PTK Texas Region</li>
+          <li>Outstanding Scholarship and Leadership Award, Laredo College</li>
+          <li>Flourishing Leader Award, Phi Theta Kappa</li>
+          <li>Standards Committee, Kappa Alpha Pi</li>
+          <li>Hispanic Business Student Association</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="school" id="education">
+  <div class="wrap">
+    <h2>The University of Texas at Austin</h2>
+    <p class="deg">B.A. in Government, expected May 2028</p>
+    <p>Intended second major in Strategic and Risk Communication. Minors in Communication Studies and Social and Behavioral Sciences.</p>
+    <p class="before-ut">I started at Laredo College through dual enrollment in 2022. I finished my Associate of Arts in 2025 in the Honors Program, magna cum laude, with a Certificate of Academic Excellence.</p>
+  </div>
+</section>
+</main>
+
+<!-- ===== CONTACT ===== -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <p><b>Let’s talk.</b> I’m open to internships in spring, summer or fall.</p>
+    <div class="links">
+      <a href="mailto:karennmunozz1906@gmail.com">karennmunozz1906@gmail.com</a>
+      <a href="https://www.linkedin.com/in/karen-edith-hinojosa-5123b5368/">LinkedIn</a>
+      <!-- To add a resume, upload resume.pdf next to this file and do the same here.
+      <a href="resume.pdf">Resume (PDF)</a>
+      -->
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
